@@ -4,6 +4,7 @@ set(sillylib_SOURCES
     "src/sillylib/pch.h"
     "include/sillylib/sillylib.h"
     "include/sillylib/assert.h"
+    "include/sillylib/UniquePtr.h"
     "src/sillylib/assert.cpp"
 )
 
