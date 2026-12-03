@@ -2,6 +2,7 @@ add_executable(sillylibTests)
 
 set(sillylibTests_SOURCES
     "src/pch.h"
+    "src/sillylib/ArrayTests.cpp"
     "src/sillylib/AssertTests.cpp"
     "src/sillylib/UniquePtrTests.cpp"
 )
